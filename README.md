@@ -257,7 +257,7 @@ This project was developed as a Software Engineering project at Denison Universi
 The project focused on building a practical technology solution for a community partner while applying software engineering principles across mobile development, backend systems, database design, testing, and deployment.
 
 ## Team
-**Bach Nguyen · Taemin Lee · Dev Manghat · Cheryl Nguyen · Hieu Tran**
+**Bach Nguyen · Taemin Lee · Hieu Tran · Cheryl Nguyen · Dev Manghat**
 
 ## License
-This project was developed for the Licking County Food Pantry Network of Ohio, USA and Denison University.
+This project was developed for the **Licking County Food Pantry Network of Ohio, USA and Denison University.**
