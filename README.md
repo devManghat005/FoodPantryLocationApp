@@ -163,32 +163,51 @@ This allows important updates to be communicated directly through the applicatio
 
 </table>
 
----
+
 ### Real-Time Synchronization
 
 Pantry information is synchronized through **Supabase Realtime**, allowing updates made by administrators to appear in connected clients without requiring users to manually refresh.
 
+---
+
 ## Technology
 
-| Area | Technology |
-|---|---|
-| Mobile Framework | React Native / Expo |
-| Language | TypeScript |
-| Navigation | Expo Router |
-| Backend | Supabase |
-| Database | PostgreSQL |
-| Authentication | Supabase Auth |
-| Maps | React Native Maps |
-| Mapping APIs | Google Maps / Apple Maps |
-| Realtime Data | Supabase Realtime |
-| Testing | Jest |
-| Deployment | Expo Application Services (EAS) |
+**Frontend:**
+
+<p>
+  <img src="https://img.shields.io/badge/-React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/-Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />
+  <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/-Expo%20Router-000020?style=for-the-badge&logo=expo&logoColor=white" />
+</p>
+
+**Backend:**
+
+<p>
+  <img src="https://img.shields.io/badge/-Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/-PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
+</p>
+
+**Maps & Location:**
+
+<p>
+  <img src="https://img.shields.io/badge/-React%20Native%20Maps-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/-Google%20Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/-Apple%20Maps-000000?style=for-the-badge&logo=apple&logoColor=white" />
+</p>
+
+**Testing & Deployment:**
+
+<p>
+  <img src="https://img.shields.io/badge/-Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" />
+  <img src="https://img.shields.io/badge/-Expo%20EAS-000020?style=for-the-badge&logo=expo&logoColor=white" />
+</p>
 
 ---
 
 ## Architecture
 
-The application follows a client–backend architecture built around React Native and Supabase.
+The application follows a client–backend architecture built around **React Native** and **Supabase**.
 
 <p align="center">
   <img src="assets/images/system-architecture.jpg" alt="App System Architecture" width="900">
@@ -198,10 +217,8 @@ The application uses PostgreSQL for structured pantry data, Supabase Auth and Ro
 
 ## System Documentation
 
-For detailed technical documentation, see:
-```
-SYSTEM_DOCS.md
-```
+For detailed technical documentation, see: [SYSTEM_DOCS.md](https://github.com/TaemnLee/FoodPantryLocationApp/blob/main/SYSTEM_DOCS.md)
+
 The system documentation covers:
 - Development environment setup
 - Application architecture
