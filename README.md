@@ -1,52 +1,114 @@
 # Licking County Food Pantry Network
 
-A mobile application developed with the **Licking County Food Pantry Network** to help community members find nearby food pantries and access up-to-date information about their services.
+<p align="center">
+  <img src="assets/images/fpn-logo.png" alt="Licking County Food Pantry Network" width="350">
+</p>
 
-The app brings pantry locations, operating hours, available food categories, and announcements into a single, accessible mobile experience.
+<p align="center">
+  A mobile application helping residents of Licking County, Ohio find local food pantries,
+  explore available services, and stay informed about real-time updates.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React%20Native-0.81-61DAFB?style=flat&logo=react&logoColor=white">
+  <img src="https://img.shields.io/badge/Expo-54-000020?style=flat&logo=expo&logoColor=white">
+  <img src="https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat&logo=typescript&logoColor=white">
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white">
+  <img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-333333?style=flat">
+</p>
+
+---
+
+## Overview
+
+The **Licking County Food Pantry Network** mobile application was developed in collaboration with the Licking County Food Pantry Network to make food assistance information more accessible to community members.
+
+The application brings pantry locations, operating schedules, food availability, announcements, and administrative updates into a single mobile experience.
+
+---
 
 ## Features
 
 ### Find Nearby Pantries
 
-Explore food pantry locations through an interactive map and search for pantries by name or location.
+Explore food pantry locations through an interactive map and quickly identify nearby resources.
 
-Each pantry provides information including:
+<p align="center">
+  <img src="assets\gifs\FPN-User-General-Search.gif" alt="Finding nearby food pantries" width="800">
+</p>
 
-- Address and location
-- Current operating status
+Users can:
+
+- Browse pantry locations on a map
+- Search for pantries
+- View pantry addresses
+- Check current operating status
+- Navigate to pantry locations
+
+---
+
+### Pantry Information
+
+View detailed information about individual food pantries in one place.
+
+<p align="center">
+  <img src="assets\gifs\FPN-User-Filtering.gif" alt="Filtering pantry information" width="800">
+</p>
+
+Each pantry can provide:
+
 - Hours of operation
 - Seasonal availability
 - Available food categories
+- Current operating status
 - Temporary closures
+- Location information
 
-### Stay Updated
+---
 
-The announcements system provides users with current information about:
+### Announcements
+
+Stay informed about changes across the food pantry network.
+
+<p align="center">
+  <img src="assets\gifs\FPN-User-Notifications.gif" alt="Viewing pantry announcements" width="800">
+</p>
+
+Announcements can communicate:
 
 - Pantry closures
 - Schedule changes
 - Events
-- General updates
+- General network updates
 
-Announcements can be network-wide or associated with individual pantries.
+Announcements may apply to the entire network or to individual pantries.
 
-### Real-Time Information
+---
 
-Pantry information is synchronized with the backend using **Supabase Realtime**, allowing updates made by administrators to appear in the app without requiring users to manually refresh.
+### Real-Time Updates
+
+Pantry information is synchronized through **Supabase Realtime**, allowing updates made by administrators to appear in connected clients without requiring users to manually refresh.
+
+---
 
 ### Administrative Management
 
-Authorized administrators can manage pantry information directly through the app, including:
+Authorized administrators can manage pantry information directly through the application.
 
-- Pantry locations and addresses
+<p align="center">
+  <img src="docs/gifs/admin.gif" alt="Administrative pantry management" width="800">
+</p>
+
+Administrators can manage:
+
+- Pantry locations
+- Addresses
 - Operating hours
 - Seasonal availability
 - Inventory information
 - Announcements
 
-## Screenshots
-
-<!-- Add screenshots or a short demo video here -->
+---
 
 ## Technology
 
@@ -62,6 +124,9 @@ Authorized administrators can manage pantry information directly through the app
 | Mapping APIs | Google Maps / Apple Maps |
 | Realtime Data | Supabase Realtime |
 | Testing | Jest |
+| Deployment | Expo Application Services (EAS) |
+
+---
 
 ## Architecture
 
