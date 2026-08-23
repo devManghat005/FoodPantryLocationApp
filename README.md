@@ -1,7 +1,7 @@
 # Licking County Food Pantry Network
 
 <p align="center">
-  <img src="assets/images/fpn-logo.png" alt="Licking County Food Pantry Network" width="350">
+  <img src="assets/images/fpn-logo-white-background.png" alt="Licking County Food Pantry Network" width="350">
 </p>
 
 <p align="center">
@@ -161,22 +161,12 @@ This allows important updates to be communicated directly through the applicatio
 </td>
 </tr>
 
-<tr>
-<td width="50%" valign="middle">
+</table>
 
+---
 ### Real-Time Synchronization
 
 Pantry information is synchronized through **Supabase Realtime**, allowing updates made by administrators to appear in connected clients without requiring users to manually refresh.
-
-</td>
-
-<td width="50%" align="center">
-
-</td>
-</tr>
-
-</table>
----
 
 ## Technology
 
@@ -200,26 +190,10 @@ Pantry information is synchronized through **Supabase Realtime**, allowing updat
 
 The application follows a client–backend architecture built around React Native and Supabase.
 
-```text
-┌─────────────────────────────┐
-│      React Native App       │
-│                             │
-│  Home · Map · Announcements │
-│         · Admin             │
-└──────────────┬──────────────┘
-               │
-               ▼
-┌─────────────────────────────┐
-│           Supabase          │
-│                             │
-│  PostgreSQL · Auth · RLS    │
-│         · Realtime          │
-└──────────────┬──────────────┘
-               │
-               ▼
-      Pantry Network Data
+<p align="center">
+  <img src="assets/images/system-architecture.jpg" alt="App System Architecture" width="900">
+</p>
 
-```
 The application uses PostgreSQL for structured pantry data, Supabase Auth and Row-Level Security for administrative access, and Supabase Realtime to synchronize changes with connected clients.
 
 ## System Documentation
