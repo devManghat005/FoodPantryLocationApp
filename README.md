@@ -29,13 +29,13 @@ The application brings pantry locations, operating schedules, food availability,
 
 ## Features
 
+<table>
+<tr>
+<td width="50%" valign="middle">
+
 ### Find Nearby Pantries
 
 Explore food pantry locations through an interactive map and quickly identify nearby resources.
-
-<p align="center">
-  <img src="assets\gifs\FPN-User-General-Search.gif" alt="Finding nearby food pantries" width="800">
-</p>
 
 Users can:
 
@@ -45,15 +45,27 @@ Users can:
 - Check current operating status
 - Navigate to pantry locations
 
----
+</td>
+
+<td width="50%" align="center">
+
+<img src="assets/gifs/FPN-User-General-Search.gif" alt="Finding nearby food pantries" width="300">
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+<img src="assets/gifs/FPN-User-Filtering.gif" alt="Filtering pantry information" width="300">
+
+</td>
+
+<td width="50%" valign="middle">
 
 ### Pantry Information
 
-View detailed information about individual food pantries in one place.
-
-<p align="center">
-  <img src="assets\gifs\FPN-User-Filtering.gif" alt="Filtering pantry information" width="800">
-</p>
+Filter food pantries according to your preferences and quickly find the resources that are most relevant to you.
 
 Each pantry can provide:
 
@@ -64,15 +76,15 @@ Each pantry can provide:
 - Temporary closures
 - Location information
 
----
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="middle">
 
 ### Announcements
 
 Stay informed about changes across the food pantry network.
-
-<p align="center">
-  <img src="assets\gifs\FPN-User-Notifications.gif" alt="Viewing pantry announcements" width="800">
-</p>
 
 Announcements can communicate:
 
@@ -83,21 +95,27 @@ Announcements can communicate:
 
 Announcements may apply to the entire network or to individual pantries.
 
----
+</td>
 
-### Real-Time Updates
+<td width="50%" align="center">
 
-Pantry information is synchronized through **Supabase Realtime**, allowing updates made by administrators to appear in connected clients without requiring users to manually refresh.
+<img src="assets/gifs/FPN-User-Notifications.gif" alt="Viewing pantry announcements" width="300">
 
----
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+<img src="assets/gifs/FPN-Admin-General.gif" alt="Administrative pantry management" width="300">
+
+</td>
+
+<td width="50%" valign="middle">
 
 ### Administrative Management
 
 Authorized administrators can manage pantry information directly through the application.
-
-<p align="center">
-  <img src="docs/gifs/admin.gif" alt="Administrative pantry management" width="800">
-</p>
 
 Administrators can manage:
 
@@ -105,9 +123,59 @@ Administrators can manage:
 - Addresses
 - Operating hours
 - Seasonal availability
-- Inventory information
-- Announcements
 
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="middle">
+
+### Inventory Management
+
+Administrators can update pantry inventory information to help community members understand what resources are currently available.
+
+</td>
+
+<td width="50%" align="center">
+
+<img src="assets/gifs/FPN-Admin-Inventory.gif" alt="Administrative inventory management" width="300">
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+<img src="assets/gifs/FPN-Admin-Notifications.gif" alt="Administrative announcement management" width="300">
+
+</td>
+
+<td width="50%" valign="middle">
+
+### Network Announcements
+
+Administrators can create and manage announcements for the pantry network or individual pantry locations.
+
+This allows important updates to be communicated directly through the application.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="middle">
+
+### Real-Time Synchronization
+
+Pantry information is synchronized through **Supabase Realtime**, allowing updates made by administrators to appear in connected clients without requiring users to manually refresh.
+
+</td>
+
+<td width="50%" align="center">
+
+</td>
+</tr>
+
+</table>
 ---
 
 ## Technology
