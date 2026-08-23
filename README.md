@@ -5,8 +5,13 @@
 </p>
 
 <p align="center">
-  A mobile application helping residents of Licking County, Ohio find local food pantries,
-  explore available services, and stay informed about real-time updates.
+  A mobile application helping residents of Licking County, Ohio
+  find local food pantries, explore available services, and stay
+  informed about changes across the pantry network.
+</p>
+
+<p align="center">
+  <strong>Built for a real community partner. Designed around real community needs.</strong>
 </p>
 
 <p align="center">
@@ -63,7 +68,7 @@ Users can:
 
 <td width="50%" valign="middle">
 
-### Pantry Information
+### Filter Pantries
 
 Filter food pantries according to your preferences and quickly find the resources that are most relevant to you.
 
@@ -163,11 +168,6 @@ This allows important updates to be communicated directly through the applicatio
 
 </table>
 
-
-### Real-Time Synchronization
-
-Pantry information is synchronized through **Supabase Realtime**, allowing updates made by administrators to appear in connected clients without requiring users to manually refresh.
-
 ---
 
 ## Technology
@@ -214,6 +214,26 @@ The application follows a client–backend architecture built around **React Nat
 </p>
 
 The application uses PostgreSQL for structured pantry data, Supabase Auth and Row-Level Security for administrative access, and Supabase Realtime to synchronize changes with connected clients.
+
+---
+
+## Real-Time Synchronization
+
+The application uses **Supabase Realtime** to synchronize pantry information between administrators and connected users.
+
+When an administrator updates pantry information, the change is propagated to connected clients without requiring users to manually refresh the application.
+
+This allows information such as:
+
+- Operating status
+- Hours of operation
+- Inventory
+- Seasonal availability
+- Announcements
+
+to remain synchronized across the application.
+
+---
 
 ## System Documentation
 
